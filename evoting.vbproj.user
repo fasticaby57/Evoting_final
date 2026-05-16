@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\Users\ADMIN\Documents\thesis\evoting\My Project\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="frmAdminDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmAdminLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmCandidateManagement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmChangePassword.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmDatabaseConnection.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmElectionMonitor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmQRScanner.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmStudentStatistics.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmVotingBallot.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="VoterStatisticsControl.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
